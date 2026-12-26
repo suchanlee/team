@@ -1,4 +1,4 @@
-# Engineering Team
+# Team
 
 A local Codex sidebar plugin for one operator on one Mac. Iris leads four generalist engineers. Their names, task assignments, evidence and decisions persist in SQLite. Each task gets a Codex thread and an isolated Git worktree. The per-user service keeps working while the sidebar is closed and the Mac is awake.
 
