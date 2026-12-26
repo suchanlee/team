@@ -1,0 +1,15 @@
+{
+  "name": "engineering-team",
+  "version": "1.0.0",
+  "description": "Coordinate a local team of Codex engineers.",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Engineering Team",
+    "shortDescription": "Plan, delegate and verify changes on this Mac",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "composerIcon": "./icon.svg",
+    "logo": "./icon.svg",
+    "defaultPrompt": ["Open Engineering Team"]
+  }
+}

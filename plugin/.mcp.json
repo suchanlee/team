@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "engineering-team": {
+      "command": "/opt/homebrew/bin/node",
+      "args": ["./server.cjs"],
+      "cwd": "."
+    }
+  }
+}

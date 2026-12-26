@@ -1,0 +1,12 @@
+{
+  "name": "engineering-local",
+  "interface": { "displayName": "Engineering Local" },
+  "plugins": [
+    {
+      "name": "engineering-team",
+      "source": { "source": "local", "path": "./plugin" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

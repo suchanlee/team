@@ -1,0 +1,37 @@
+{
+  "name": "engineering-team",
+  "version": "1.0.0",
+  "description": "Local Codex sidebar for parallel engineering work and verified handoffs",
+  "scripts": {
+    "test": "tsc && node --test tests/*.test.ts",
+    "build": "node scripts/build.mjs",
+    "ui": "node tests/browser.mjs",
+    "live": "node tests/live.ts",
+    "controls": "node tests/controls.ts",
+    "live:lead": "node tests/lead-live.ts",
+    "live:ui": "LIVE_BROWSER=1 node tests/browser.mjs",
+    "live:pipeline": "node tests/pipeline-live.ts",
+    "live:conflict": "node tests/conflict.ts",
+    "live:regression": "node tests/regression.ts",
+    "live:repair": "node tests/repair.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.7.5",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}
